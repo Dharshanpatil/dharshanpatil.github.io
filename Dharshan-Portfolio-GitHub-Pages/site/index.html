@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d13">
+<meta name="description" content="Dharshan Patil — DevOps and backend development portfolio. Explore infrastructure labs, API development and automation projects.">
+<title>Dharshan Patil | DevOps & Backend</title>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("intro-active");setTimeout(function(){if(!window.portfolioIntroReady){document.documentElement.classList.remove("intro-active");}},5000);</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<section class="boot-screen" id="bootScreen" aria-label="Portfolio terminal introduction">
+  <div class="boot-grid" aria-hidden="true"></div>
+  <div class="boot-orbit boot-orbit-one" aria-hidden="true"></div><div class="boot-orbit boot-orbit-two" aria-hidden="true"></div>
+  <div class="boot-shell">
+    <div class="boot-topbar"><div class="window-dots"><i></i><i></i><i></i></div><span class="boot-window-title">dharshan@portfolio: ~</span><span class="boot-env"><i></i> PORTFOLIO TERMINAL</span></div>
+    <div class="boot-content">
+      <div class="boot-command boot-line"><span class="boot-user">dharshan@portfolio</span><span class="boot-path">:~$</span> whoami</div>
+      <div class="boot-identity">
+        <span class="boot-logo" aria-hidden="true"><span> &gt;_ </span></span>
+        <div><p class="boot-kicker">HELLO, WORLD.</p><h1>Dharshan <em>Patil<span>.</span></em></h1><p class="boot-role">DevOps &amp; Backend Development</p></div>
+      </div>
+      <div class="boot-command boot-line boot-line-two"><span class="boot-user">dharshan@portfolio</span><span class="boot-path">:~$</span> ls ./workspace</div>
+      <div class="boot-directory boot-line boot-line-three"><span><i class="dir-icon" aria-hidden="true"></i> projects/</span><span><i class="dir-icon" aria-hidden="true"></i> tech-stack/</span><span><i class="dir-icon" aria-hidden="true"></i> about/</span></div>
+      <div class="boot-command boot-line boot-line-four"><span class="boot-user">dharshan@portfolio</span><span class="boot-path">:~$</span> <span class="boot-typed">./open-portfolio</span><span class="boot-caret" aria-hidden="true"></span></div>
+      <div class="boot-action" id="bootAction">
+        <div class="boot-action-copy"><span class="tiny-dot" aria-hidden="true"></span><div><b>Ready to explore.</b><small>Press Enter or tap to launch the portfolio.</small></div></div>
+        <button class="boot-enter" id="bootEnter" type="button"><span>Enter portfolio</span><kbd>ENTER</kbd></button>
+      </div>
+      <div class="boot-progress" id="bootProgress" hidden>
+        <div class="boot-progress-top"><span id="bootStatus" aria-live="polite">Initializing portfolio...</span><span id="bootPercent">0%</span></div>
+        <div class="boot-progress-track" id="bootProgressTrack" role="progressbar" aria-label="Opening portfolio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bootProgressFill"></div></div>
+        <div class="boot-logs" id="bootLogs"></div>
+      </div>
+    </div>
+    <div class="boot-footer"><span><span class="boot-ready-dot"></span> <span id="bootState">AWAITING INPUT</span></span><span>Linux / Containers / APIs</span></div>
+  </div>
+</section>
+<div id="siteContent">
+<a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"></div>
+<header class="header">
+  <div class="nav-wrap">
+    <a href="#home" class="brand" aria-label="Dharshan Patil home"><span class="brand-mark"><i></i><i></i><i></i></span><span>DHARSHAN<span class="brand-period">.</span><small>ENGINEERING PORTFOLIO</small></span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#projects">Projects</a><a href="#stack">Tech stack</a><a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="#contact"><span class="status-dot"></span> Let's connect</a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero wrap" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="signal"></span> INFRASTRUCTURE · AUTOMATION · BACKEND</div>
+    <p class="name-line">Hello, I'm Dharshan Patil.</p>
+    <h1 id="heroTitle" tabindex="-1">From code<br>to <em>cloud<span class="period">.</span></em></h1>
+    <div class="role"><span>~/</span><span id="roleText">DevOps &amp; Backend Developer</span><span class="cursor"></span></div>
+    <p class="hero-description">I build backend services and explore the infrastructure that makes software reliable — from Linux and containers to Kubernetes, cloud and automated delivery.</p>
+    <div class="hero-actions"><a class="button primary" href="#projects">Explore my projects</a><a class="button secondary" href="#stack">View tech stack</a></div>
+    <div class="hero-meta"><span class="pin">◉</span> India <span class="meta-divider"></span> Computer science engineering</div>
+  </div>
+  <div class="hero-visual" aria-label="Animated illustration of a software delivery pipeline">
+    <div class="visual-top"><span><i class="tiny-dot"></i> DELIVERY PIPELINE</span><span class="demo-label">SIMULATION</span></div>
+    <div class="infra-grid">
+      <div class="infra-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="pipeline">
+        <div class="pipeline-node" data-step="0"><span class="node-icon git-icon">⑂</span><span><b>Source</b><small>Git repository</small></span><span class="node-light"></span></div>
+        <div class="pipe"><i></i></div>
+        <div class="pipeline-node" data-step="1"><span class="node-icon build-icon">⌘</span><span><b>Build &amp; test</b><small>CI pipeline</small></span><span class="node-light"></span></div>
+        <div class="pipe"><i></i></div>
+        <div class="pipeline-node" data-step="2"><span class="node-icon docker-icon">▦</span><span><b>Container</b><small>Docker image</small></span><span class="node-light"></span></div>
+        <div class="pipe"><i></i></div>
+        <div class="pipeline-node deploy-node" data-step="3"><span class="node-icon kube-icon">✳</span><span><b>Deploy</b><small>Kubernetes cluster</small></span><span class="node-light"></span></div>
+      </div>
+      <div class="cluster"><div class="cluster-title">CLUSTER</div><div class="pods"><div class="pod"><span></span></div><div class="pod"><span></span></div><div class="pod"><span></span></div></div><div class="cluster-foot"><span class="tiny-dot"></span> REPLICAS READY</div></div>
+    </div>
+    <div class="terminal">
+      <div class="terminal-header"><div class="window-dots"><i></i><i></i><i></i></div><span>deploy-demo.sh</span><button id="replay" aria-label="Replay delivery pipeline">⟳ Replay</button></div>
+      <div class="terminal-body" id="terminalBody" aria-live="off"><div><span class="prompt">$</span> ./deploy --environment demo</div><div><span class="log-ok">✓</span> Build successful</div><div><span class="log-ok">✓</span> Container image created</div><div><span class="log-ok">✓</span> Deployment ready <span class="terminal-cursor">▋</span></div></div>
+    </div>
+  </div>
+</section>
+<div class="tech-ribbon" aria-label="Core areas of focus"><div class="wrap ribbon-inner"><span>LINUX</span><i></i><span>DOCKER</span><i></i><span>KUBERNETES</span><i></i><span>GIT / CI-CD</span><i></i><span>JAVA</span><i></i><span>SPRING BOOT</span><i></i><span>PYTHON</span><i></i><span>SQL</span></div></div>
+<section class="section wrap" id="projects">
+  <div class="section-head reveal"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects &amp; <em>labs.</em></h2></div><p>Infrastructure experiments, backend prototypes and systems design — with the implementation context for each.</p></div>
+  <div class="project-toolbar reveal"><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="devops" aria-pressed="false">DevOps</button><button class="filter" data-filter="backend" aria-pressed="false">Backend</button></div><span class="project-count" id="projectCount">05 PROJECTS</span></div>
+  <div class="project-grid" id="projectGrid">
+    <article class="project featured reveal" data-category="devops">
+      <div class="project-art kube-art"><div class="art-caption"><span class="mini-light"></span> KUBERNETES LAB</div><div class="diagram kube-diagram"><div class="service-box">SERVICE <span>NodePort</span></div><div class="branch-line"></div><div class="replica-row"><div class="replica">▦<span>nginx</span></div><div class="replica">▦<span>nginx</span></div><div class="replica">▦<span>nginx</span></div></div><div class="diagram-bottom">namespace / deployment / service</div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>DEVOPS</span><span class="project-status">Hands-on lab</span></div><h3>Kubernetes deployment &amp; networking</h3><p>Explored Nginx deployments, replica management, namespaces, NodePort services, labels and pod-to-pod communication.</p><div class="tags"><span>Kubernetes</span><span>Nginx</span><span>Linux</span><span>kubectl</span></div><button class="text-button" data-project="kubernetes">Explore case study <span>↗</span></button></div>
+    </article>
+    <article class="project reveal" data-category="devops backend">
+      <div class="project-art docker-art"><div class="art-caption"><span class="mini-light"></span> CONTAINERIZED DEV ENV</div><div class="container-stack"><div class="stack-box"><span class="box-icon">⌘</span> FastAPI <small>API</small></div><div class="stack-connector"></div><div class="stack-box db"><span class="box-icon">▤</span> PostgreSQL <small>DB</small></div><div class="container-label">DOCKER NETWORK</div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>DEVOPS / BACKEND</span><span class="project-status">Prototype</span></div><h3>Containerized API &amp; database</h3><p>Worked with FastAPI, SQLAlchemy and Docker-based PostgreSQL for REST API development and local data persistence.</p><div class="tags"><span>Docker</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span></div><button class="text-button" data-project="containers">Explore case study <span>↗</span></button></div>
+    </article>
+    <article class="project reveal" data-category="backend">
+      <div class="project-art resume-art"><div class="art-caption"><span class="mini-light"></span> DOCUMENT AUTOMATION</div><div class="doc-flow"><div class="doc-icon"><i></i><i></i><i></i><small>PDF / DOCX</small></div><div class="flow-pulse"></div><div class="parser-box">⌘<small>PARSE</small></div><div class="flow-pulse"></div><div class="sheet-icon"><i></i><i></i><i></i><i></i><small>SHEETS</small></div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>BACKEND / AUTOMATION</span><span class="project-status">Prototype</span></div><h3>Resume parsing automation</h3><p>Designed a Spring Boot service to extract candidate information from resumes and integrate it with Google Sheets.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>Apache Tika</span><span>Google API</span></div><button class="text-button" data-project="resume">Explore case study <span>↗</span></button></div>
+    </article>
+    <article class="project reveal" data-category="backend">
+      <div class="project-art tracking-art"><div class="art-caption"><span class="mini-light"></span> EVENT-DRIVEN DESIGN</div><div class="gps-map"><div class="route route-a"></div><div class="route route-b"></div><div class="route route-c"></div><span class="map-point mp1"></span><span class="map-point mp2"></span><span class="map-point mp3"></span><span class="map-point mp4"></span><div class="bus-marker">BUS</div><div class="event-tag">GPS → Kafka → API</div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>BACKEND / SYSTEM DESIGN</span><span class="project-status">Architecture</span></div><h3>Real-time bus tracking backend</h3><p>Designed a backend architecture for BMTC tracking, including GPS updates, trip management and event-driven components.</p><div class="tags"><span>Spring Boot</span><span>Kafka</span><span>MySQL</span><span>JWT</span></div><button class="text-button" data-project="tracking">Explore case study <span>↗</span></button></div>
+    </article>
+    <article class="project reveal" data-category="backend">
+      <div class="project-art marketplace-art"><div class="art-caption"><span class="mini-light"></span> MARKETPLACE SYSTEM DESIGN</div><div class="schema"><div><b>Organizer</b><span>organizer_id</span></div><i></i><div><b>Trip</b><span>trip_id</span></div><i></i><div><b>Departure</b><span>departure_id</span></div></div></div>
+      <div class="project-content"><div class="project-kicker"><span>BACKEND / PRODUCT DESIGN</span><span class="project-status">In planning</span></div><h3>Travel marketplace backend</h3><p>Planned a multi-organizer marketplace with listing management, departure dates, search, enquiries, favourites and reviews.</p><div class="tags"><span>SQL</span><span>Data modeling</span><span>REST APIs</span><span>Authentication</span></div><button class="text-button" data-project="travel">Explore case study <span>↗</span></button></div>
+    </article>
+  </div>
+</section>
+<section class="section stack-section" id="stack">
+  <div class="wrap">
+    <div class="section-head reveal"><div><p class="eyebrow">TECHNICAL TOOLKIT</p><h2>My engineering <em>stack.</em></h2></div><p>DevOps is my primary focus, supported by a foundation in backend application development.</p></div>
+    <div class="stack-layout">
+      <div class="skill-panel reveal"><div class="skill-title"><span class="skill-symbol">▦</span><div><h3>Infrastructure &amp; DevOps</h3><p>Hands-on exploration</p></div></div><div class="skill-list">
+        <div><span class="skill-icon">≋</span><span><b>Linux / WSL</b><small>Shell, processes, files, networking</small></span></div>
+        <div><span class="skill-icon blue">▦</span><span><b>Docker</b><small>Containers, images, networks, databases</small></span></div>
+        <div><span class="skill-icon blue">✳</span><span><b>Kubernetes</b><small>Pods, deployments, services, namespaces</small></span></div>
+        <div><span class="skill-icon orange">⑂</span><span><b>Git &amp; shell scripting</b><small>Version control and automation fundamentals</small></span></div>
+      </div></div>
+      <div class="skill-panel reveal"><div class="skill-title"><span class="skill-symbol purple">⌘</span><div><h3>Backend development</h3><p>Project experience</p></div></div><div class="skill-list">
+        <div><span class="skill-icon orange">J</span><span><b>Java &amp; Spring Boot</b><small>REST services, layered architecture</small></span></div>
+        <div><span class="skill-icon blue">Py</span><span><b>Python &amp; FastAPI</b><small>REST APIs, validation, data processing</small></span></div>
+        <div><span class="skill-icon">▤</span><span><b>MySQL &amp; PostgreSQL</b><small>Relational schemas, queries, ORM</small></span></div>
+        <div><span class="skill-icon purple">⌁</span><span><b>API integrations</b><small>Google Sheets API, authentication</small></span></div>
+      </div></div>
+      <div class="skill-panel learning-panel reveal"><div class="skill-title"><span class="skill-symbol orange">↗</span><div><h3>Building deeper DevOps expertise</h3><p>Current learning roadmap</p></div></div><div class="learning-list"><div><b>Cloud</b><span>AWS fundamentals, EC2, IAM</span></div><div><b>CI/CD</b><span>GitHub Actions, Jenkins</span></div><div><b>Infrastructure as code</b><span>Terraform, Ansible</span></div><div><b>Observability</b><span>Prometheus, Grafana, logging</span></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="section wrap about-section" id="about">
+  <div class="about-card reveal"><div class="about-mark" aria-hidden="true"><div class="about-grid"></div><div class="monogram">DP<span>.</span></div><div class="about-label"><span class="tiny-dot"></span> DEVOPS &amp; BACKEND</div></div><div class="about-copy"><p class="eyebrow">ABOUT ME</p><h2>Curious by nature.<br><em>Engineer by choice.</em></h2><p>I'm Dharshan Patil, a developer with a computer science engineering background at MS Ramaiah Institute of Technology, focused on DevOps and building backend systems. I enjoy understanding what happens beyond the code — how software runs, communicates and gets deployed.</p><p>I work on hands-on labs and practical application prototypes, with an interest in cloud infrastructure, release automation, and reliable API development.</p><div class="about-details"><div><span>BASE</span><b>India</b></div><div><span>FOCUS</span><b>DevOps &amp; backend</b></div><div><span>INTERESTS</span><b>Cloud &amp; automation</b></div></div></div></div>
+</section>
+<section class="contact-section" id="contact"><div class="wrap contact-inner reveal"><div><p class="eyebrow"><span class="signal"></span> GET IN TOUCH</p><h2>Let's build something<br><em>that ships.</em></h2><p>Interested in backend systems, cloud infrastructure, DevOps and automation. Let’s connect to discuss projects, ideas and collaborations.</p></div><div class="contact-card"><div class="contact-top"><span class="contact-avatar">DP<span>.</span></span><div><b>Dharshan Patil</b><small>DevOps &amp; backend development</small></div></div><div id="contactLinks" class="contact-links"></div><p class="contact-note" id="contactNote">Email, GitHub, LinkedIn and résumé links will be added when available.</p><button class="button secondary contact-copy" id="copyProfile">Copy portfolio introduction</button><div id="copyStatus" class="copy-status" aria-live="polite"></div></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span><span>DHARSHAN<span class="brand-period">.</span></span></a><span>DevOps • Backend • Automation</span><div class="footer-actions"><button id="replayIntro" type="button" class="backtop">Replay intro</button><a href="#home" class="backtop">Back to top ↑</a></div></div></footer>
+<dialog id="projectDialog" class="project-dialog"><div class="dialog-top"><span class="eyebrow">PROJECT CASE STUDY</span><button id="closeDialog" aria-label="Close project details">×</button></div><div id="dialogBody"></div></dialog>
+</div>
+</body>
+</html>
