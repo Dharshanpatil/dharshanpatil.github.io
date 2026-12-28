@@ -1,6 +1,6 @@
 "use strict";
 // Add verified profile URLs here before making the portfolio public.
-const profile = { email: "", github: "", linkedin: "", resume: "" };
+const profile = { email: "dharshanpatil5@gmail.com", github: "https://github.com/dharshanpatil", linkedin: "https://www.linkedin.com/in/dharshan-patil-ba62a3278/", resume: "" };
 
 const caseStudies = {
   kubernetes: {
