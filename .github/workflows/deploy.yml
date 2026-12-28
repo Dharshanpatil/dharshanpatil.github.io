@@ -30,17 +30,17 @@ jobs:
 
       - name: Validate website files
         run: |
-          test -f site/index.html
-          test -f site/styles.css
-          test -f site/app.js
+          test -f Dharshan-Portfolio-GitHub-Pages/site/index.html
+          test -f Dharshan-Portfolio-GitHub-Pages/site/styles.css
+          test -f Dharshan-Portfolio-GitHub-Pages/site/app.js
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload website artifact
+      - name: Upload portfolio
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './site'
+          path: './Dharshan-Portfolio-GitHub-Pages/site'
 
       - name: Deploy to GitHub Pages
         id: deployment
